@@ -3,8 +3,8 @@
   "advancedMode": "false",
   "language": "en-US",
   "repository": [
-    "PBH-BTN/PeerBanHelper",
-    "PBH-BTN/BTN-Collected-Rules",
-    "PBH-BTN/Sparkle3"
+    "PeerBanHelper",
+    "BTN-Collected-Rules",
+    "Sparkle3"
   ]
 }
