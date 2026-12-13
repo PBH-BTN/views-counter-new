@@ -26,13 +26,13 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/11 12:00 AM UTC
 		</td>
 		<td>
-			1724
+			2117
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/PBH-BTN/views-counter-new/raw/master/graph/754169590/small/year.png" height="20"> 2836
+			<img alt="Response time graph" src="https://github.com/PBH-BTN/views-counter-new/raw/master/graph/754169590/small/year.png" height="20"> 3497
 		</td>
 	</tr>
 	<tr>
@@ -42,13 +42,13 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/11 12:00 AM UTC
 		</td>
 		<td>
-			106
+			125
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/PBH-BTN/views-counter-new/raw/master/graph/792975044/small/year.png" height="20"> 151
+			<img alt="Response time graph" src="https://github.com/PBH-BTN/views-counter-new/raw/master/graph/792975044/small/year.png" height="20"> 194
 		</td>
 	</tr>
 	<tr>
@@ -58,18 +58,18 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/11 12:00 AM UTC
 		</td>
 		<td>
-			20
+			22
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/PBH-BTN/views-counter-new/raw/master/graph/1108400319/small/year.png" height="20"> 33
+			<img alt="Response time graph" src="https://github.com/PBH-BTN/views-counter-new/raw/master/graph/1108400319/small/year.png" height="20"> 35
 		</td>
 	</tr>
 </table>
 
-<small><i>Last updated on 2026/12/12 11:12 PM UTC</i></small>
+<small><i>Last updated on 2026/12/13 12:15 PM UTC</i></small>
 
 ## ✂️Copy and 📋 Paste
 ### Total Views Badge
